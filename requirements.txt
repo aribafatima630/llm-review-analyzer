@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+pandas
+openai
+python-dotenv
+tiktoken
+langchain

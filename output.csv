@@ -1,0 +1,11 @@
+author,rating,review,summary
+Amit,5,"Amazing product, battery life is great and very durable.","Summary: The product is praised for its impressive battery life and durability.  
+Sentiment: Positive"
+Riya,3,"Average quality, expected better performance for the price.","Summary: The product’s quality is average and falls short of the performance expected for its price.  
+Sentiment: Negative"
+Rahul,1,"Not worth the money, stopped working after a week.","Summary: The product stopped working after a week and wasn't worth the cost.  
+Sentiment: Negative"
+Sneha,4,"Good value for money, decent performance and build quality.","Summary: Offers good value for money with decent performance and solid build quality.  
+Sentiment: Positive"
+Karan,5,"Excellent product, highly recommend it to others.","Summary: The product is excellent and highly recommended.  
+Sentiment: Positive"
